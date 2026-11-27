@@ -1,16 +1,55 @@
 .reviews {
+  padding: 60px 0 120px 0;
 }
 .reviews__title {
+  margin-bottom: 50px;
 }
 .reviews__list {
+  display: flex;
+  gap: 28px;
 }
 .reviews__item {
+  width: calc((100% - 28px * 2) / 3);
+  border-radius: 16px;
+  border: 1px solid var(--surface-overlay-light, rgba(17, 17, 17, 0.1));
+  background: var(--surface-main, #fff);
+  box-shadow: 0 4px 10px 0 rgba(17, 17, 17, 0.1);
+  padding: 56px 24px 24px 24px;
+  margin-bottom: 90px;
 }
 .reviews__img {
+  margin: 0 auto;
+  border-radius: 50%;
+  margin-bottom: 16px;
 }
 .reviews__subtitle {
+  text-align: center;
+  margin-bottom: 24px;
 }
 .reviews__text {
+  color: var(--text-muted, rgba(17, 17, 17, 0.7));
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 128.571% */
+  letter-spacing: -0.28px;
 }
 .reviews__btn {
+  border-radius: 100px;
+  border: 1px solid var(--action-primary, #fd9222);
+  padding: 14px 40px;
+  margin: 0 auto;
+  display: block;
+  color: var(--text-base, #111);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 18px; /* 128.571% */
+}
+
+.reviews__btn:hover,
+.reviews__btn:focus {
+  background: var(--action-primary, #fd9222);
+  color: var(--surface-main, #fff);
 }
