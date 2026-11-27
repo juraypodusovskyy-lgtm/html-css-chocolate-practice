@@ -1,0 +1,35 @@
+.made {
+  padding: 60px 0;
+}
+.made__title {
+}
+.made__row {
+  margin-top: 60px;
+  display: flex;
+  gap: 20px;
+}
+.made__img-wrapper {
+  width: 600px;
+  height: 400px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.made__img {
+  width: 100%;
+}
+.made__subtitle {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33333;
+  width: 350px;
+  margin-bottom: 28px;
+}
+.made__list {
+  max-width: 516px;
+  padding: 32px;
+}
+.made__item:not(:last-child) {
+  margin-bottom: 24px;
+}
+.made__item {
+}

@@ -1,0 +1,23 @@
+.benefits {
+  background: var(--surface-contrast);
+  padding: 50px 0;
+}
+.benefits__title {
+}
+.benefits__list {
+  display: flex;
+  gap: 88px;
+}
+.benefits__list-item {
+  width: 308px;
+}
+.benefits__subtitle {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33333;
+  color: var(--surface-main);
+}
+.benefits__desc {
+  color: var(--text-contrast-muted);
+  margin-top: 18px;
+}
